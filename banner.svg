@@ -1,0 +1,147 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="30%" stop-color="#11221B" />
+      <stop offset="50%" stop-color="#163024" />
+      <stop offset="70%" stop-color="#11221B" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+
+    
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#40916C" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="leafDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D6A4F" />
+      <stop offset="100%" stop-color="#1B4332" />
+    </linearGradient>
+
+    <linearGradient id="leafMid" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#40916C" />
+      <stop offset="100%" stop-color="#2D6A4F" />
+    </linearGradient>
+
+    <linearGradient id="leafLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#74C69D" />
+      <stop offset="100%" stop-color="#40916C" />
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect width="1200" height="260" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    
+    <rect width="1200" height="260" fill="url(#bgGrad)" />
+    <rect width="1200" height="260" fill="url(#centerGlow)" />
+
+    
+    <path d="M-40 210 Q 300 130, 600 200 T 1240 160" stroke="#2D6A4F" stroke-opacity="0.22" stroke-width="1.5" fill="none" />
+    <path d="M-40 70 Q 350 150, 680 60 T 1240 110" stroke="#52B788" stroke-opacity="0.15" stroke-width="1.2" fill="none" />
+
+    
+    
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-1.5 70 260; 1.5 70 260; -1.5 70 260" dur="7s" repeatCount="indefinite" />
+      <path d="M40 270 C 10 180, 45 95, 125 65 C 155 125, 140 210, 75 270 Z" fill="url(#leafDark)" />
+      <path d="M58 268 Q 92 175, 123 68" stroke="#52B788" stroke-opacity="0.35" stroke-width="1.8" fill="none" />
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="1.2 135 265; -1.8 135 265; 1.2 135 265" dur="6s" repeatCount="indefinite" />
+      <path d="M115 270 C 105 195, 145 125, 220 110 C 235 165, 205 230, 145 270 Z" fill="url(#leafMid)" />
+      <path d="M130 268 Q 172 192, 218 113" stroke="#95D5B2" stroke-opacity="0.45" stroke-width="1.6" fill="none" />
+      
+      <path d="M162 215 L 142 185 M182 182 L 160 155 M198 152 L 182 132" stroke="#95D5B2" stroke-opacity="0.35" stroke-width="1.3" stroke-linecap="round" />
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-2 35 260; 2 35 260; -2 35 260" dur="5.2s" repeatCount="indefinite" />
+      <path d="M18 265 C -10 215, 5 160, 52 142 C 68 182, 55 232, 28 265 Z" fill="url(#leafLight)" opacity="0.85" />
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="1 180 0; -1.5 180 0; 1 180 0" dur="6.5s" repeatCount="indefinite" />
+      <path d="M175 -10 Q 190 45, 225 85" stroke="#40916C" stroke-width="2" fill="none" />
+      <ellipse cx="182" cy="24" rx="14" ry="7" transform="rotate(-35 182 24)" fill="#52B788" opacity="0.8" />
+      <ellipse cx="206" cy="46" rx="15" ry="7.5" transform="rotate(28 206 46)" fill="#40916C" />
+      <ellipse cx="204" cy="72" rx="13" ry="6.5" transform="rotate(-40 204 72)" fill="#74C69D" opacity="0.85" />
+    </g>
+
+    
+    
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-1.4 1040 0; 1.4 1040 0; -1.4 1040 0" dur="6.8s" repeatCount="indefinite" />
+      <path d="M1045 -10 Q 1020 65, 975 120" stroke="#40916C" stroke-width="2.2" fill="none" />
+      <circle cx="1032" cy="28" r="13" fill="#2D6A4F" />
+      <circle cx="1046" cy="52" r="14" fill="#40916C" />
+      <circle cx="1010" cy="68" r="15" fill="#52B788" opacity="0.85" />
+      <circle cx="1022" cy="96" r="12" fill="#2D6A4F" />
+      <circle cx="985" cy="108" r="13" fill="#74C69D" opacity="0.8" />
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="1.5 1130 265; -1.5 1130 265; 1.5 1130 265" dur="7.2s" repeatCount="indefinite" />
+      <path d="M1155 270 C 1185 175, 1145 85, 1065 55 C 1035 120, 1055 208, 1120 270 Z" fill="url(#leafDark)" />
+      <path d="M1138 268 Q 1102 172, 1067 58" stroke="#52B788" stroke-opacity="0.35" stroke-width="1.8" fill="none" />
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-1.8 1065 265; 1.2 1065 265; -1.8 1065 265" dur="5.8s" repeatCount="indefinite" />
+      <path d="M1085 270 C 1095 200, 1055 135, 985 122 C 970 172, 998 232, 1055 270 Z" fill="url(#leafMid)" />
+      <path d="M1070 268 Q 1030 196, 987 125" stroke="#95D5B2" stroke-opacity="0.45" stroke-width="1.6" fill="none" />
+    </g>
+
+    
+    <circle cx="290" cy="68" r="2.5" fill="#95D5B2" opacity="0.7">
+      <animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="335" cy="195" r="2" fill="#74C69D" opacity="0.6">
+      <animate attributeName="opacity" values="0.7;0.15;0.7" dur="4.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="885" cy="62" r="2.5" fill="#95D5B2" opacity="0.7">
+      <animate attributeName="opacity" values="0.8;0.2;0.8" dur="3.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="855" cy="202" r="2" fill="#52B788" opacity="0.6">
+      <animate attributeName="opacity" values="0.2;0.75;0.2" dur="4.5s" repeatCount="indefinite" />
+    </circle>
+
+    
+    
+    <rect x="445" y="46" width="310" height="28" rx="14" fill="#1B4332" stroke="#52B788" stroke-opacity="0.55" stroke-width="1" />
+    <text x="600" y="64" text-anchor="middle" fill="#95D5B2" font-family="&#39;Segoe UI&#39;, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12" font-weight="600" letter-spacing="2">
+      FULL STACK SOFTWARE DEVELOPER
+    </text>
+
+    
+    <text x="600" y="132" text-anchor="middle" fill="#F0FDF4" font-family="&#39;Segoe UI&#39;, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="44" font-weight="700" letter-spacing="0.5">
+      Emanuel Gómez Franco
+    </text>
+
+    
+    <text x="600" y="172" text-anchor="middle" fill="#74C69D" font-family="&#39;Fira Code&#39;, &#39;JetBrains Mono&#39;, Consolas, monospace" font-size="16" font-weight="500" letter-spacing="0.8">
+      .NET  •  React  •  TypeScript  •  Go  •  Dynamics 365
+    </text>
+
+    
+    <line x1="470" y1="206" x2="582" y2="206" stroke="#40916C" stroke-opacity="0.5" stroke-width="1.2" />
+    <line x1="618" y1="206" x2="730" y2="206" stroke="#40916C" stroke-opacity="0.5" stroke-width="1.2" />
+    <path d="M600 212 C 593 204, 595 196, 600 194 C 605 196, 607 204, 600 212 Z" fill="#74C69D" />
+    <path d="M598 208 C 590 208, 586 203, 588 199 C 592 199, 597 203, 598 208 Z" fill="#40916C" />
+    <path d="M602 208 C 610 208, 614 203, 612 199 C 608 199, 603 203, 602 208 Z" fill="#40916C" />
+
+    
+    <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="15.25" stroke="#2D6A4F" stroke-opacity="0.6" stroke-width="1.5" />
+  </g>
+</svg>
