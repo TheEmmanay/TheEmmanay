@@ -20,5 +20,14 @@
 
 ---
 
-#### 📊 Actividad en GitHub
-![Estadísticas de GitHub de Emanuel](https://github-readme-stats.vercel.app/api?username=TheEmmanay&show_icons=true&theme=tokyonight&hide_border=true)
+### 📊 Métricas de GitHub
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=TheEmmanay&hide_border=false&background=0D1117&border=D4AF37&stroke=1B4332&ring=00E5FF&fire=D4AF37&currStreakNum=00E5FF&sideNums=E6EDF3&currStreakLabel=D4AF37&sideLabels=E6EDF3&dates=8B949E" alt="Estadísticas de racha de GitHub" />
+
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/00E5FF/TheEmmanay" alt="Mapa de contribuciones de TheEmmanay" width="95%" />
+
+</div>
