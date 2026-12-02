@@ -8,9 +8,9 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-emanuel--gomez--dev-0D1117?style=for-the-badge&logo=linkedin&logoColor=74C69D)](https://www.linkedin.com/in/emanuel-gomez-dev)
-[![Email](https://img.shields.io/badge/Email-emanuel29072006%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=95D5B2)](mailto:emanuel29072006@gmail.com)
-[![Ubicación](https://img.shields.io/badge/Manizales-Colombia-1B4332?style=for-the-badge&logo=googlemaps&logoColor=D8F3DC)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-emanuel--gomez--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emanuel-gomez-dev)
+[![Email](https://img.shields.io/badge/Email-emanuel29072006%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emanuel29072006@gmail.com)
+[![Ubicación](https://img.shields.io/badge/Manizales-Colombia-2D6A4F?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
 </div>
 
@@ -25,24 +25,24 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:74C69D,100:0D1117&height=2" width="100%" />
 
 #### 🌱 Lenguajes
-![C#](https://img.shields.io/badge/C%23-0D1117?style=for-the-badge&logo=csharp&logoColor=74C69D)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=95D5B2)
-![Go](https://img.shields.io/badge/Go-0D1117?style=for-the-badge&logo=go&logoColor=74C69D)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=D8F3DC)
-![PHP](https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=95D5B2)
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=74C69D)
-![Java](https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=D8F3DC)
-![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=95D5B2)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 #### 🪴 Frameworks, ERP & Herramientas
-![Dynamics 365](https://img.shields.io/badge/Dynamics%20365-1B4332?style=for-the-badge&logo=dynamics365&logoColor=D8F3DC)
-![.NET](https://img.shields.io/badge/.NET-1B4332?style=for-the-badge&logo=dotnet&logoColor=FFFFFF)
-![React](https://img.shields.io/badge/React-1B4332?style=for-the-badge&logo=react&logoColor=95D5B2)
-![Node.js](https://img.shields.io/badge/Node.js-1B4332?style=for-the-badge&logo=nodedotjs&logoColor=74C69D)
-![HTML5](https://img.shields.io/badge/HTML5-1B4332?style=for-the-badge&logo=html5&logoColor=FFFFFF)
-![CSS3](https://img.shields.io/badge/CSS3-1B4332?style=for-the-badge&logo=css3&logoColor=95D5B2)
-![WordPress](https://img.shields.io/badge/WordPress-1B4332?style=for-the-badge&logo=wordpress&logoColor=FFFFFF)
-![Git](https://img.shields.io/badge/Git-1B4332?style=for-the-badge&logo=git&logoColor=74C69D)
+![Dynamics 365](https://img.shields.io/badge/Dynamics%20365-002050?style=for-the-badge&logo=dynamics365&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:40916C,100:0D1117&height=2" width="100%" />
 
