@@ -1,7 +1,7 @@
 ### Hola, soy Emanuel Gómez Franco 👋
 **Full Stack Software Developer** enfocando mi carrera en arquitecturas escalables con **.NET, React, TypeScript y Go**.
 
-- 🔭 Actualmente desarrollando soluciones web en **AJ Creative Studios** y cursando 6.º semestre de **Ingeniería en Sistemas** (UAM).
+- 🔭 Actualmente apoyo en tareas de desarrollo y soporte evolutivo sobre el ecosistema Dynamics 365 y cursando 6.º semestre de **Ingeniería en Sistemas** (UAM).
 - 🌱 Profundizando en arquitectura empresarial con **.NET**, **Microsoft Dynamics 365** y servicios en **Go**.
 - 📫 Contáctame: **emanuel29072006@gmail.com** | [LinkedIn](https://www.linkedin.com/in/emanuel-gomez-dev)
 
