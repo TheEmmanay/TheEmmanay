@@ -1,16 +1,24 @@
-## Hi there 👋
+### Hola, soy Emanuel Gómez Franco 👋
+**Full Stack Software Developer** enfocando mi carrera en arquitecturas escalables con **.NET, React, TypeScript y Go**.
 
-<!--
-**TheEmmanay/TheEmmanay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 Actualmente desarrollando soluciones web en **AJ Creative Studios** y cursando 6.º semestre de **Ingeniería en Sistemas** (UAM).
+- 🌱 Profundizando en arquitectura empresarial con **.NET**, **Microsoft Dynamics 365** y servicios en **Go**.
+- 📫 Contáctame: **emanuel29072006@gmail.com** | [LinkedIn](https://www.linkedin.com/in/emanuel-gomez-dev)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Stack Tecnológico
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+#### 📊 Actividad en GitHub
+![Estadísticas de GitHub de Emanuel](https://github-readme-stats.vercel.app/api?username=TheEmmanay&show_icons=true&theme=tokyonight&hide_border=true)
